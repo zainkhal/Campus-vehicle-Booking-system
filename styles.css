@@ -1,0 +1,119 @@
+/* ---------- GLOBAL DARK THEME ---------- */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+
+    background: #121212;     /* dark background */
+    color: #ffffff;        /* white text */
+}
+
+/* ---------- NAVBAR BLUE ---------- */
+
+.topbar {
+    background: #0057e7;   /* navbar blue */
+    color: #fff;
+    padding: 12px;
+}
+
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+.topbar a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.container {
+    padding: 18px;
+    max-width: 1000px;
+    margin: 18px auto;
+
+    background: #1e1e1e;     /* dark card */
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+
+    color: #ffffff;
+}
+
+/* ---------- FORMS ---------- */
+
+form { margin: 12px 0 }
+
+label {
+    display: block;
+    margin: 8px 0 4px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="datetime-local"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+
+    border: 1px solid #555;
+    border-radius: 4px;
+
+    background: #222;
+    color: white;
+}
+
+button {
+    background: #0057e7;
+    color: #fff;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* ---------- TABLE ---------- */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.table th,
+.table td {
+    padding: 8px;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+/* ---------- ALERT ---------- */
+
+.notice {
+    background: #003f7f;
+    padding: 10px;
+    border-left: 4px solid #88c7ff;
+    margin-bottom: 12px;
+    color: white;
+}
+
+/* ---------- ROLE BASED DASHBOARD COLORS ---------- */
+
+/* Student = Light Green */
+.dashboard-student {
+    background-color: #c8f7c5 !important;
+    color: #003300 !important;
+}
+
+/* Admin = Light Red */
+.dashboard-admin {
+    background-color: #f7c5c5 !important;
+    color: #330000 !important;
+}
